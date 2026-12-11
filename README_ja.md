@@ -26,9 +26,8 @@ LiDARとの通信には[urg_library ver.1.2.5](https://github.com/UrgNetworks/ur
 
 # 対応機種
 北陽電機製のSCIP 2.2に対応した測域センサ  
-動作確認済み機種：`UTM-30LX-EW`, `UST-10LX`, `UTM-30LX`, `URG-04LX-UG01`
-
-動作確認済み環境：`foxy`, `galactic`
+動作確認済み機種：`UTM-30LX-EW`, `UST-10LX`, `UTM-30LX`, `URG-04LX-UG01`  
+動作確認済み環境：`foxy`, `galactic`  
 
 # ライセンス
 本パッケージのライセンスは`Apache License 2.0`です。  
